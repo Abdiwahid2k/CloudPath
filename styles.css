@@ -63,3 +63,6 @@ tbody tr:nth-child(odd) { background:#edf5ff; }
 .feedback-form label { font-weight:700; }
 .feedback-form button { border:0; cursor:pointer; justify-self:start; }
 @media(max-width:760px){th,td{padding:9px;font-size:.9rem}}
+
+.video-section video {display:block;width:100%;max-width:720px;height:auto;border-radius:10px;margin:16px auto;}
+.site-nav a {transition:color .2s ease;}
